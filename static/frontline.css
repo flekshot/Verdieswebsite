@@ -1,0 +1,17 @@
+.front-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; align-items:start }
+.front-box { padding:18px; min-width:0 }
+.front-box h2 { margin:0 0 14px; font-size:17px }
+.front-box p,.front-support p { margin:7px 0; line-height:1.5; overflow-wrap:anywhere }
+.front-row { padding:12px 0; border-top:1px solid var(--line); display:grid; gap:4px }
+.front-row header { display:flex; justify-content:space-between; align-items:start; gap:9px; flex-wrap:wrap }
+.front-row small,.front-support small { color:var(--muted); line-height:1.45 }
+.front-row .btn-row { flex-wrap:wrap }
+.front-row > .btn-lite { justify-self:start }
+.front-table { overflow-x:auto; margin:10px 0 }
+.front-table table { width:100%; border-collapse:collapse }
+.front-table th,.front-table td { padding:8px; text-align:left; border-bottom:1px solid var(--line); font-size:12px }
+.front-support { padding:10px 0; color:var(--muted) }
+.front-support summary { cursor:pointer; font-weight:600; color:var(--text) }
+.front-effect { display:grid; gap:10px; border:1px solid var(--line); border-radius:8px; margin:8px 0; padding:10px; min-width:0 }
+.front-effect [hidden] { display:none }
+@media(max-width: 780px){ .front-grid { grid-template-columns:minmax(0,1fr) } .front-box { padding:14px } }

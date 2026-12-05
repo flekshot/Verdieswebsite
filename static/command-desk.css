@@ -1,0 +1,81 @@
+body[data-game-view=hq] {
+  --desk-rule:#3e4c54;
+  --desk-muted:#b9c6cb;
+  --desk-signal:#f5c16b;
+  background:#121a20;
+}
+.desk-mast.start-panel {margin:0 0 clamp(13px,2vw,24px);padding:0;border:0;box-shadow:none;background:none}
+.desk-title-row,.desk-tools,.desk-strip,.desk-order,.desk-order-action {display:flex;align-items:center;justify-content:space-between;gap:12px}
+.desk-title-row {padding:0 0 clamp(12px,1.5vw,20px);border-bottom:1px solid var(--desk-rule)}
+.desk-title-row h1 {margin:4px 0 0;font-size:clamp(2.15rem,4.2vw,4.4rem);line-height:1.04;letter-spacing:-.048em;font-weight:650;color:#f1f4f1}
+.desk-context.start-overview {display:flex;align-items:baseline;gap:.6rem 1rem;flex-wrap:wrap;padding:0;margin:0;border:0;font-size:.9rem;color:var(--desk-muted)}
+.desk-context .desk-phase {display:inline-flex;align-items:center;gap:.43em}
+.desk-phase:before {content:"";width:.43em;height:.43em;border-radius:100%;background:currentColor}
+.desk-phase[data-phase=active] {color:#a6d6c4}
+.desk-phase[data-phase=scheduled] {color:var(--desk-signal)}
+.desk-tools {flex-wrap:wrap;justify-content:end}
+.desk-tools .btn-lite,.desk-tools .btn {min-height:40px;background:transparent;color:#e1e9e9;border:1px solid var(--desk-rule);border-radius:3px}
+.desk-strip {justify-content:start;flex-wrap:wrap;gap:4px 24px;border-bottom:1px solid var(--desk-rule)}
+.desk-strip:empty {display:none}
+.desk-strip>a,.desk-archive {color:#ebd3a0;font-size:.9rem}
+.desk-clock {flex:1 1 270px;color:var(--desk-muted);min-width:0}
+.desk-clock summary {display:flex;align-items:center;gap:10px;min-height:42px;cursor:pointer;list-style:none;font-size:.9rem}
+.desk-clock summary::-webkit-details-marker {display:none}
+.desk-clock summary::after {content:"";height:6px;width:6px;flex:none;margin-left:2px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg)}
+.desk-clock[open] summary::after {transform:rotate(225deg)}
+.desk-clock-time {color:#edf1ed;font-variant-numeric:tabular-nums}
+.desk-clock progress {appearance:none;display:block;margin-left:4px;width:70px;height:3px;background:var(--desk-rule);border:0;color:#a8c2c5}
+.desk-clock progress::-webkit-progress-bar {background:var(--desk-rule)}
+.desk-clock progress::-webkit-progress-value {background:#a8c2c5}
+.desk-clock progress::-moz-progress-bar {background:#a8c2c5}
+.desk-clock dl {max-width:480px;margin:0 0 12px}
+.desk-clock dl>div {display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:5px 0;border-top:1px solid var(--desk-rule);font-size:.88rem}
+.desk-clock dd {margin:0;text-align:right;font-variant-numeric:tabular-nums}
+.desk-mast .start-decision-desk {margin:0;padding:0;border:0;border-bottom:1px solid var(--desk-rule);border-radius:0}
+.desk-mast .start-action-card {display:block}
+.desk-order {padding:8px 12px;border-left:3px solid var(--desk-signal);background:#20292c;color:#f0f0e9}
+.desk-order.recorded {border-left-color:#87b8a7}
+.desk-order-copy {display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 14px;min-width:0}
+.desk-status {color:var(--desk-signal);font-size:.87rem}
+.recorded .desk-status {color:#afcebd}
+.desk-order-copy strong {font-weight:600;overflow-wrap:anywhere;font-size:1rem}
+.desk-order-action {flex:none;gap:16px}
+.desk-order-action time {font-variant-numeric:tabular-nums;font-size:.84rem;color:#c5cdcd}
+.desk-order-action .btn {min-height:38px;border:1px solid #98814b;color:#ffe1a0;background:transparent;border-radius:3px}
+.desk-more summary {padding:7px 12px;width:fit-content;color:var(--desk-muted);cursor:pointer;font-size:.88rem}
+.desk-mast .start-preparation,.desk-archive {display:inline-block;margin:.65rem 0 0}
+.desk-mast .sector-balance {padding:10px 0;background:transparent;border:0;border-bottom:1px solid var(--desk-rule)}
+.sector-workspace.layout {grid-template-columns:minmax(0,1.95fr) minmax(280px,1fr);gap:clamp(14px,2vw,32px);align-items:start}
+.sector-workspace .map-panel {min-width:0;padding:0;background:transparent;border:0;box-shadow:none;overflow:visible}
+.sector-workspace .map-panel>.section-head {min-height:44px;margin:0;padding:0 0 7px;border:0;gap:8px}
+.sector-workspace .map-panel>.section-head h2 {color:#f2f4f2;font-size:1.1rem;letter-spacing:-.015em}
+.sector-workspace .map-panel .sector-count {margin:2px 0 0;font-size:.8rem;color:var(--desk-muted)}
+.sector-workspace .map-frame {border:1px solid var(--desk-rule);border-radius:2px;overflow:hidden}
+.desk-followup {display:grid;gap:12px;margin-top:18px}
+.desk-followup>.sector-history {padding:0}
+.desk-mast :is(button,a,summary):focus-visible {outline:2px solid #b5ddf5;outline-offset:3px}
+@media(prefers-reduced-motion:no-preference){
+  .desk-clock summary::after {transition:transform .16s ease}
+  .desk-clock[open] dl,.desk-more[open] .desk-order {animation:desk-open .17s ease-out}
+  @keyframes desk-open {from{opacity:0;transform:translateY(-3px)}to{opacity:1;transform:none}}
+}
+@media(max-width:800px){.sector-workspace.layout{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:620px){
+  .desk-mast .desk-title-row {align-items:flex-start;gap:8px}
+  .desk-title-row h1 {font-size:clamp(1.8rem,7vw,2.55rem)}
+  .desk-context.start-overview {font-size:.8rem;gap:1px 8px}
+  .desk-tools {gap:5px}
+  .desk-tools .btn,.desk-tools .btn-lite {font-size:.81rem;min-height:40px;padding:5px 8px}
+  .desk-order {align-items:start;gap:7px;padding:8px}
+  .desk-order-copy,.desk-order-action {display:grid;gap:2px}
+  .desk-order-action {justify-items:end;flex:0 1 auto;text-align:right}
+  .desk-order-action time {font-size:.75rem}
+  .desk-order-action .btn {font-size:.8rem;min-height:40px;padding:4px 7px}
+  .desk-order-copy strong {font-size:.93rem}
+  .desk-clock summary {gap:7px;flex-wrap:wrap;min-height:44px}
+  .desk-clock progress {margin-left:auto;width:33px}
+  .desk-mast .sector-balance {display:flex;flex-wrap:wrap;gap:5px 12px}
+  .desk-mast .sector-balance dl {gap:5px 14px}
+  .desk-mast .sector-balance h2 {margin:0}
+}
+@media(max-width:390px){.desk-tools{max-width:108px}.desk-clock progress{display:none}}

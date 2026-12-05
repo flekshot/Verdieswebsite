@@ -1,0 +1,37 @@
+/* Tactical HQ, chosen variant B. Existing modules and actions remain in place. */
+body[data-game-view]{--tact-ink:#e7f1ff;--tact-night:#080e1b;--tact-panel:#111e33;--tact-surface:#152640;--tact-edge:#324767;--tact-accent:#a3d8ff;--tact-accent-rgb:124 190 242;
+ background:radial-gradient(ellipse at 68% 0%,rgb(var(--tact-accent-rgb)/.10),transparent 43%),var(--tact-night)}
+body[data-game-skin="cis"]{--tact-panel:#1f1826;--tact-surface:#2e202e;--tact-edge:#6e465d;--tact-accent:#ff9e95;--tact-accent-rgb:237 124 116}
+body[data-game-skin="staff"]{--tact-accent:#c9baff;--tact-accent-rgb:164 145 236;--tact-edge:#51466e}
+body[data-game-view] .top{background:linear-gradient(180deg,var(--tact-panel),var(--tact-night));border-color:var(--tact-edge)}
+body[data-game-view] #nav .nav-item.current{background:var(--tact-surface);color:var(--tact-accent);box-shadow:inset 0 0 0 1px var(--tact-edge)}
+body[data-game-view] .terminal-deck>.panel,body[data-game-view] .terminal-deck .map-panel,body[data-game-view] .terminal-deck .detail{background:linear-gradient(160deg,var(--tact-surface),var(--tact-panel) 53%,var(--tact-night));border-color:var(--tact-edge)}
+body[data-game-view="hq"] .terminal-intro{display:none}
+body[data-game-view="hq"] .layout{grid-template-columns:minmax(0,2.4fr) minmax(280px,1fr)}
+.tact-sector{isolation:isolate;position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:end;gap:clamp(.85rem,2.8vw,2rem);padding:clamp(1rem,3vw,2rem);margin-bottom:1rem;border:1px solid var(--tact-edge);border-radius:14px;overflow:hidden;background:radial-gradient(ellipse at 90% 30%,rgb(var(--tact-accent-rgb)/.16),transparent 62%),linear-gradient(120deg,var(--tact-panel),var(--tact-night))}
+.tact-sector>.terminal-art{position:absolute;z-index:-1;right:5%;top:-12%;height:130%;width:52%;color:var(--tact-accent);opacity:.2;pointer-events:none}
+.tact-sector h1{margin:.25rem 0 .4rem;color:var(--tact-ink);font-size:clamp(1.7rem,3.8vw,3rem);line-height:1.04;letter-spacing:-.035em}
+.tact-kicker{display:flex;align-items:center;gap:.45rem;color:var(--tact-accent);font-size:.77rem;letter-spacing:.11em;font-weight:800}
+.tact-kicker::before{content:"";width:.44rem;height:.44rem;border-radius:2px;transform:rotate(45deg);background:currentColor;box-shadow:0 0 .7rem currentColor}
+.tact-copy{color:#d4e2f5;max-width:45ch;margin:.4rem 0 .75rem}
+.tact-actions{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center}
+.tact-readout{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.45rem;margin:0}
+.tact-readout>div{min-width:0;padding:.65rem .6rem;border:1px solid var(--tact-edge);border-top-color:var(--tact-accent);border-radius:8px;background:var(--tact-panel)}
+.tact-readout dt{font-size:.75rem;color:#c2d5ee;overflow-wrap:anywhere;line-height:1.25}
+.tact-readout dd{margin:.3rem 0 0;font:780 clamp(1.25rem,3vw,2rem)/1 system-ui,sans-serif;color:var(--tact-ink);font-variant-numeric:tabular-nums}
+.tact-map-tools{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:.65rem .8rem;gap:.6rem;border-bottom:1px solid var(--tact-edge)}
+.tact-layers{display:flex;gap:.35rem;flex-wrap:wrap}
+.tact-layer{min-height:40px;padding:.4rem .7rem;color:#dcecff;background:var(--tact-panel);border:1px solid var(--tact-edge);border-radius:7px;cursor:pointer;font-weight:700}
+.tact-layer[aria-pressed="true"]{color:var(--tact-accent);background:rgb(var(--tact-accent-rgb)/.14);border-color:var(--tact-accent);box-shadow:inset 0 -2px var(--tact-accent)}
+.tact-layer:hover,.tact-layer:focus-visible{border-color:var(--tact-accent)}
+.tact-footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.35rem .7rem;padding:.65rem .8rem;color:#d4e2f5;font-size:.8rem;border-top:1px solid var(--tact-edge)}
+.tact-footer strong{color:var(--tact-accent)}
+.tact-recent{margin-top:1rem}
+.tact-recent p{margin:.18rem 0;color:#e3ecfa}
+.tact-recent .terminal-log{padding-block:.25rem .4rem}
+.tact-detail-note{margin-top:.7rem;padding:.65rem .75rem;border-inline-start:2px solid var(--tact-accent);background:rgb(var(--tact-accent-rgb)/.075);overflow-wrap:anywhere}
+.tact-detail-note small{color:var(--tact-accent);font-weight:760}
+.tact-detail-note p{margin:.25rem 0 0}
+@media(min-width:741px){body[data-game-view="hq"] .layout>.detail{position:sticky;top:.7rem}}
+@media(max-width:740px){body[data-game-view="hq"] .layout{grid-template-columns:minmax(0,1fr)}.tact-sector{grid-template-columns:minmax(0,1fr)}.tact-sector>.terminal-art{width:75%;right:-10%}.tact-layers{width:100%}.tact-layer{flex:1}.tact-map-tools{padding:.55rem}.tact-sector{padding:.9rem}.tact-readout>div{padding:.55rem .45rem}}
+@media(prefers-reduced-motion:reduce){.tact-sector *, .tact-map-tools *{animation:none!important;transition:none!important}}

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Эскиз штаба Республики · Внешнее Кольцо</title>
+<link rel="stylesheet" href="../../static/map.css">
+<style>
+:root{color-scheme:dark;--bg:#121a20;--paper:#dce2df;--ink:#17272c;--muted:#aebbc3;--rule:#3d4c56;--accent:#f6c15d;--panel:#141e26;--line:#3d4c56;font:16px/1.45 "Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:#f3f5f2} button,select,summary{font:inherit}
+a{color:inherit} :focus-visible{outline:3px solid #659bff;outline-offset:3px}
+.shell{max-width:1510px;margin:auto;padding:0 clamp(16px,4vw,64px) 32px}
+.mast,.desk,.bar,.map-head,.dossier-top,.decision summary{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.mast{padding:19px 0;border-bottom:1px solid var(--rule)} .brand{font-weight:750;letter-spacing:-.02em}
+.mast small,footer{color:var(--muted)} .desk{align-items:end;padding:clamp(20px,3.5vw,48px) 0 21px}
+h1,h2,p,dl,dd{margin:0} h1{font-size:clamp(40px,5.1vw,80px);font-weight:640;letter-spacing:-.059em;line-height:1.02}
+.sector-name{font-size:15px;color:var(--muted);margin-bottom:5px}.desk a,.back{font-size:.9rem;text-underline-offset:4px}
+.bar{border-block:1px solid var(--rule);padding:10px 0;font-size:.93rem;color:#c2cdd2;gap:8px 20px;flex-wrap:wrap}
+.bar strong{color:#f3f5f2;font-weight:600} .bar time,.price,.data dd{font-variant-numeric:tabular-nums}
+.decision{border-bottom:1px solid var(--rule);background:#1b252b}
+.decision summary{cursor:pointer;list-style:none;padding:11px 16px;border-left:3px solid var(--accent);min-height:48px}
+.decision summary::-webkit-details-marker{display:none}.decision summary b{font-weight:640}.action{color:var(--accent);white-space:nowrap}
+.decision[open] .action{display:none}.decision[open] summary:after{content:"Свернуть ↑";color:var(--accent)}
+.order{display:grid;grid-template-columns:1fr auto;gap:5px 24px;padding:14px 19px 18px;border-top:1px solid var(--rule)}
+.order small{color:var(--muted)}.price{grid-column:2;grid-row:1/3;align-self:center;font-size:1.5rem}
+.board{display:grid;grid-template-columns:minmax(0,1.95fr) minmax(280px,1fr);align-items:start;gap:clamp(16px,2.3vw,36px);margin-top:22px}
+.map-head{margin:0 0 10px}.map-head h2,.dossier-top h2{font-size:1.05rem;font-weight:620}
+.map-head a{font-size:.875rem;color:#cad3d6;text-underline-offset:3px}
+.map-host{overflow:hidden;border:1px solid var(--rule)}
+.om-viewport{background-color:#10171e}.om-footer{background:#121b23}.om-tools{border-radius:2px}
+.om-focus-ring,.om-select-ring{stroke:var(--accent)}.om-tick{stroke:var(--accent)}.om-active .om-planet-label{fill:#ffe7b8}
+.om-reticle{animation:none}.om-planet-label{font-family:inherit}
+.folio{background:var(--paper);color:var(--ink);scroll-margin-top:10px}
+.dossier-top{padding:11px 17px}.dossier-top .back{display:none}
+.plate{margin:0;height:clamp(145px,15vw,215px);position:relative;overflow:hidden;background:#101821}
+.plate img{position:absolute;right:-5%;top:-31%;width:140%;height:165%;max-width:none;object-fit:cover;display:block}
+.folio-body{padding:clamp(17px,2vw,32px)}.folio h3{margin:0;font-size:clamp(28px,2.8vw,45px);line-height:1.08;letter-spacing:-.045em;font-weight:650}
+#control{margin:7px 0 20px;color:#374e56}.data>div{padding:8px 0;border-top:1px solid #9eacae;display:flex;justify-content:space-between;gap:10px}
+.data dd{font-weight:650;text-align:right}.folio label{display:block;margin:20px 0 5px;font-size:.86rem}
+.folio select{width:100%;min-height:44px;color-scheme:light;background:#eff3f1;color:#15282b;border:1px solid #788c90;border-radius:2px;padding:6px 10px}
+footer{font-size:.82rem;margin-top:20px} [hidden]{display:none!important}
+@media(max-width:800px){.board{grid-template-columns:1fr}.map-host .om-viewport{max-height:560px}.folio{display:grid;grid-template-columns:1fr 1.2fr}.dossier-top{grid-column:1/-1}.dossier-top .back{display:inline}.plate{height:100%;min-height:170px}.folio-body{padding-top:5px}}
+@media(max-width:540px){.shell{padding:0 12px 22px}.mast{padding:11px 0}.desk{padding:15px 0 12px}.sector-name{font-size:.86rem}.desk>a{display:none}.bar{font-size:.8rem;padding:6px 0}.decision summary{align-items:start;padding:10px;gap:8px}.action{font-size:.82rem}.board{margin-top:14px;gap:16px}.map-head{margin-bottom:5px}.map-host .om-viewport{max-height:480px}.folio{display:block}.plate{height:150px;min-height:0}.folio-body{padding:16px}.mast small{font-size:.74rem}.om-footer{padding:7px;gap:5px}.om-key{font-size:.73rem}}
+@media(max-width:540px){
+  .map-host .om-compact .om-viewport{width:100%;height:clamp(520px,65svh,620px);max-height:none}
+  .map-host .om-compact .om-planet-label{font-size:17px}
+}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body><main class="shell">
+<header class="mast"><span class="brand">Системная война</span><small>Эскиз · данные демоверсии</small></header>
+<div class="desk"><div><p class="sector-name">Штаб Республики</p><h1>Внешнее Кольцо</h1></div><a href="#dossier">К досье системы ↓</a></div>
+<div class="bar"><span>Командир Республики</span><span>Следующая волна снабжения · <strong><time id="supply"></time> МСК</strong></span></div>
+<details class="decision"><summary><span><b>Требуется голос</b> · Оборона Орто-Плутонии</span><span class="action">К закупке ↓</span></summary>
+<div class="order"><strong>Оборона II → III</strong><small>Получатель · Орто-Плутония</small><b class="price">8 ОР</b></div></details>
+<div class="board">
+<section id="map"><div class="map-head"><h2>Карта сектора</h2><a href="#world">Выбрать из списка ↓</a></div><div class="map-host" id="atlas"></div></section>
+<aside class="folio" id="dossier" tabindex="-1"><div class="dossier-top"><h2>Досье системы</h2><a class="back" href="#map">К карте ↑</a></div>
+<figure class="plate"><img id="photo" alt=""></figure>
+<div class="folio-body"><h3 id="name"></h3><p id="control"></p><dl class="data">
+<div><dt>Оборона</dt><dd id="defense"></dd></div><div><dt>Запас снабжения</dt><dd id="stock"></dd></div><div><dt>Гарнизон</dt><dd id="garrison"></dd></div></dl>
+<label for="world">Досье другой системы</label><select id="world"></select></div></aside>
+</div><footer>Снимок демонстрационной кампании. Выбор системы меняет досье в этом эскизе.</footer></main>
+<script type="application/json" id="snapshot">{"worlds":[{"id":"ord-cestus","name":"Орд-Цестус","control":"republic","controlLabel":"Удерживается Республикой","defense":3,"garrison":true,"stock":60.0},{"id":"orto-plutonia","name":"Орто-Плутония","control":"republic","controlLabel":"Удерживается Республикой","defense":2,"garrison":true,"stock":60.0},{"id":"abafar","name":"Абафар","control":"republic","controlLabel":"Удерживается Республикой","defense":3,"garrison":true,"stock":60.0},{"id":"ukio","name":"Укио","control":"unknown","controlLabel":"Нет подтверждённых сведений","defense":null,"garrison":null,"stock":null},{"id":"molavar","name":"Молавар","control":"unknown","controlLabel":"Нет подтверждённых сведений","defense":null,"garrison":null,"stock":null},{"id":"rodia","name":"Родия","control":"unknown","controlLabel":"Нет подтверждённых сведений","defense":null,"garrison":null,"stock":null},{"id":"christophsis","name":"Кристофсис","control":"unknown","controlLabel":"Нет подтверждённых сведений","defense":null,"garrison":null,"stock":null},{"id":"ryloth","name":"Рилот","control":"unknown","controlLabel":"Нет подтверждённых сведений","defense":null,"garrison":null,"stock":null},{"id":"hypori","name":"Хайпори","control":"unknown","controlLabel":"Нет подтверждённых сведений","defense":null,"garrison":null,"stock":null},{"id":"geonosis","name":"Джеонозис","control":"unknown","controlLabel":"Нет подтверждённых сведений","defense":null,"garrison":null,"stock":null},{"id":"mandalore","name":"Мандалор","control":"unknown","controlLabel":"Нет подтверждённых сведений","defense":null,"garrison":null,"stock":null},{"id":"toydaria","name":"Тойдария","control":"unknown","controlLabel":"Нет подтверждённых сведений","defense":null,"garrison":null,"stock":null},{"id":"nal-hutta","name":"Нал Хатта","control":"unknown","controlLabel":"Нет подтверждённых сведений","defense":null,"garrison":null,"stock":null},{"id":"ord-mantell","name":"Орд-Мантелл","control":"unknown","controlLabel":"Нет подтверждённых сведений","defense":null,"garrison":null,"stock":null}],"edges":[["ord-cestus","orto-plutonia"],["orto-plutonia","abafar"],["molavar","rodia"],["christophsis","ryloth"],["ryloth","hypori"],["molavar","hypori"],["hypori","geonosis"],["geonosis","christophsis"],["geonosis","ryloth"],["orto-plutonia","mandalore"],["mandalore","ukio"],["ukio","toydaria"],["toydaria","molavar"],["rodia","nal-hutta"],["nal-hutta","christophsis"],["abafar","ord-mantell"],["ord-mantell","hypori"]],"nextSupply":"2026-12-05T18:58:15.980658+00:00"}</script>
+<script src="../../static/map.js"></script>
+<script>
+const {worlds,edges,nextSupply}=JSON.parse(document.getElementById('snapshot').textContent);
+const el=id=>document.getElementById(id);
+el('supply').textContent=new Intl.DateTimeFormat('ru-RU',{timeZone:'Europe/Moscow',hour:'2-digit',minute:'2-digit'}).format(new Date(nextSupply));
+for(const world of worlds)el('world').add(new Option(world.name,world.id));
+function selectWorld(id,fromMap=false){
+  const world=worlds.find(w=>w.id===id);
+  el('world').value=id;el('name').textContent=world.name;el('control').textContent=world.controlLabel;
+  el('defense').textContent=world.defense==null?'Нет сведений':['0','I','II','III','IV','V'][world.defense]||world.defense;
+  el('stock').textContent=world.stock==null?'Нет сведений':world.stock+' ЕС';
+  el('garrison').textContent=world.garrison==null?'Нет сведений':world.garrison?'Размещён':'Отсутствует';
+  el('photo').src='../../static/art/'+id+'-orbit.webp';
+  OuterMap.render(el('atlas'),{planets:worlds,routes:edges,selected:id,onSelect:key=>selectWorld(key,true)});
+  if(fromMap&&matchMedia('(max-width:800px)').matches){el('dossier').focus({preventScroll:true});el('dossier').scrollIntoView({block:'start'});}
+}
+el('world').addEventListener('change',e=>selectWorld(e.target.value));selectWorld('orto-plutonia');
+</script></body></html>

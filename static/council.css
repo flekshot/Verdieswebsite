@@ -1,0 +1,13 @@
+.council-screen,.council-choices,.council-option{display:grid;gap:14px}
+.council-box,.council-report,.council-option{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:16px;min-width:0}
+.council-box{margin-bottom:14px}.council-box h2{font-size:18px;margin:0 0 12px}
+.council-card{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.council-card:last-child{border-bottom:0}
+.council-card p,.council-report p{margin:5px 0;color:var(--muted);white-space:pre-wrap}
+.council-card small,.council-report small{display:block;color:var(--muted);line-height:1.6}.council-tabs{flex-wrap:wrap}
+.council-option legend{color:var(--muted);padding-inline:4px}
+.council-ballot{padding:16px 0;align-items:center}
+.council-ballot strong{display:block;margin:3px 0;font-size:1.08rem;line-height:1.4}
+.council-ballot .btn{flex:none}
+.council-ballot small{font-variant-numeric:tabular-nums}
+.council-choices,.council-modal{line-height:1.5}
+@media(max-width:650px){.council-card{align-items:flex-start;flex-direction:column}.council-card .btn-row{flex-wrap:wrap}.council-box,.council-option{padding:12px}}

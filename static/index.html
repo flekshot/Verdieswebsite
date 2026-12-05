@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b1520">
+<title>Orbital — Стратегический штаб</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%238261e5'/%3E%3Cellipse cx='20' cy='20' rx='15' ry='6' transform='rotate(-40 20 20)' fill='none' stroke='white' stroke-width='2'/%3E%3Ccircle cx='20' cy='20' r='6' fill='white'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/static/styles.css?v=commander-audit-1">
+<link rel="stylesheet" href="/static/map.css?v=sector-dossier-1">
+<link rel="stylesheet" href="/static/orders.css">
+<script defer src="/static/orders.js?v=operation-steps-1"></script>
+<script defer src="/static/map.js?v=sector-dossier-1"></script>
+<link rel="stylesheet" href="/static/council.css?v=sector-2">
+<link rel="stylesheet" href="/static/frontline.css">
+<script defer src="/static/council.js?v=sector-2"></script>
+<script defer src="/static/frontline.js?v=attack-phase-2"></script>
+<script defer src="/static/fieldwork.js?v=commander-audit-1"></script>
+<script defer src="/static/discord.js?v=service-role-2"></script>
+<link rel="stylesheet" href="/static/strategy.css">
+<script defer src="/static/strategy.js?v=commander-audit-1"></script>
+<script defer src="/static/admin.js?v=section-nav-1"></script>
+<link rel="stylesheet" href="/static/campaign.css">
+<link rel="stylesheet" href="/static/combat.css">
+<link rel="stylesheet" href="/static/commerce.css?v=purchase-ledger-1">
+<link rel="stylesheet" href="/static/engineering.css">
+<link rel="stylesheet" href="/static/military.css">
+<script defer src="/static/campaign.js?v=forces-roster-1"></script>
+<script defer src="/static/commerce.js?v=purchase-ledger-1"></script>
+<script defer src="/static/combat.js?v=blockade-2"></script>
+<script defer src="/static/engineering.js?v=world-selection-1"></script>
+<script defer src="/static/military.js?v=world-selection-1"></script>
+<link rel="stylesheet" href="/static/resources.css?v=voyages-2">
+<script defer src="/static/resources.js?v=supply-recipients-2"></script>
+<link rel="stylesheet" href="/static/game-ux.css?v=game-ux-2">
+<link rel="stylesheet" href="/static/terminal.css?v=game-ux-5">
+<script defer src="/static/terminal.js?v=first-steps-2"></script>
+<link rel="stylesheet" href="/static/onboarding.css?v=hq-first-steps-1">
+<link rel="stylesheet" href="/static/forces.css?v=forces-roster-1">
+<link rel="stylesheet" href="/static/sector.css?v=section-nav-1">
+<link rel="stylesheet" href="/static/command-desk.css?v=1">
+<script defer src="/static/onboarding.js?v=command-desk-1"></script>
+<script defer src="/static/audit-ux.js?v=commander-audit-1"></script>
+<script defer src="/static/forces.js?v=forces-roster-1"></script>
+<script defer src="/static/app.js?v=sector-desk-1"></script>
+<script defer src="/static/console.js?v=campaign-roles-2"></script>
+<script defer src="/static/forecast.js?v=local-demo-1"></script>
+</head>
+<body>
+<a class="skip" href="#content">Перейти к содержанию</a>
+<header class="top"><div class="top-inner">
+<a class="brand" href="#hq" aria-label="Orbital Command — штаб"><span class="brand-mark"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="8.6" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M12 18C-.2 26.9 4.3 32 19.4 24.6 30.9 19 38.2 10.3 34.4 9.9c-1.6-.2-5 1.1-8.9 3.1" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><circle cx="30" cy="7" r="1.7" fill="currentColor"/></svg></span><span class="brand-name">ORBITAL <small>COMMAND</small></span></a>
+<nav id="nav" aria-label="Основные разделы" hidden>
+  <div id="nav-quick"></div>
+  <div class="nav-disclosure">
+    <button id="sections-toggle" type="button" aria-expanded="false" aria-controls="sections-panel">Разделы <span class="nav-chevron" aria-hidden="true"></span></button>
+    <div id="sections-panel" hidden></div>
+  </div>
+</nav>
+<div class="header-actions"><button class="icon-btn header-search" data-act="search" aria-label="Поиск по штабу" title="Поиск по штабу"></button><div id="identity"></div></div>
+</div></header>
+<main id="content" class="page" tabindex="-1"><div class="boot">Подключение к штабу…</div></main>
+<footer class="footer"><span>Orbital Command</span><a class="admin-entry" hidden href="#admin">Администратор</a><span id="campaign-footer">Публичный штаб Республики</span></footer>
+<dialog id="overlay" aria-labelledby="dialog-title"><div class="modal-head"><div><div class="eyebrow" id="dialog-tag">Штаб кампании</div><h2 id="dialog-title" tabindex="-1"></h2></div><button type="button" class="icon-btn" data-act="dismiss" aria-label="Закрыть">×</button></div><div id="dialog-body"></div></dialog>
+<div id="toast" aria-live="polite" role="status"></div>
+<noscript>Для работы штаба включите JavaScript.</noscript>
+</body>
+</html>

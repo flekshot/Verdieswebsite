@@ -1,0 +1,166 @@
+:root {
+  --bg: #09121c;
+  --panel: #111e2b;
+  --panel2: #172736;
+  --line: #314251;
+  --soft: #192a39;
+  --text: #eff6fa;
+  --muted: #b5c4d0;
+  --sub: #a4b4c2;
+  --accent: #a6dcf1;
+}
+body {background:linear-gradient(150deg,#101e2b,#09121c 55%);line-height:1.5}
+body[data-game-view] .top {background:#0c1722f5;border-color:#293b4a}
+.top-inner,.page,.footer {max-width:1520px}
+.brand-mark {color:#bceaff;background:#16354a;box-shadow:inset 0 0 0 1px #385b72}
+.brand-name small {color:#a2c6d8}
+.header-actions {margin-inline-start:auto}
+.header-actions .btn,.header-actions .icon-btn {min-height:42px}
+.header-actions .header-search {width:42px;color:#c6dbe6}
+#nav .nav-item {border-radius:0;font-size:.875rem;color:var(--muted)}
+#nav .nav-item.current {background:transparent;box-shadow:none;color:var(--text)}
+#nav .nav-item.current::after {inset:auto 8px 0;height:3px;background:var(--terminal-faction)}
+@media (min-width:741px) {
+  .top-inner:has(#nav a:nth-child(5)) {
+    display:grid;grid-template-columns:1fr auto;grid-template-areas:"brand controls" "navigation navigation";
+    align-items:center;gap:0 14px;padding-top:5px;
+  }
+  .top-inner:has(#nav a:nth-child(5)) .brand {grid-area:brand;justify-self:start}
+  .top-inner:has(#nav a:nth-child(5)) .header-actions {grid-area:controls}
+  #nav:has(a:nth-child(5)) {grid-area:navigation;display:flex;flex-wrap:wrap;gap:0 5px;max-width:100%;overflow:visible}
+  #nav:has(a:nth-child(5)) .nav-item {min-height:39px;padding-inline:8px}
+}
+.page {padding-top:clamp(14px,2vw,28px)}
+body[data-game-view] .terminal-intro {
+  background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;
+  min-height:0;padding:4px 0 clamp(16px,2vw,26px);margin-bottom:20px;box-shadow:none
+}
+.terminal-intro::before,.terminal-intro .terminal-art {display:none}
+.terminal-intro h1 {font-size:clamp(1.85rem,3.4vw,3rem)}
+.terminal-intro .lede {color:var(--muted);font-size:1rem;line-height:1.5;max-width:66ch}
+.terminal-deck .map-panel,.terminal-deck .detail,.terminal-deck>.panel {background:#111e2b;border-color:#304454}
+.sector-cover {
+  overflow:hidden;isolation:isolate;position:relative;margin:0 0 20px;padding:0;
+  border:1px solid #324c60;border-radius:14px;background:#050d16;
+}
+.sector-lead::before {
+  content:"";position:absolute;z-index:-1;inset:0;
+  background:linear-gradient(90deg,#0c1e2c 0%,#0c1e2cee 24%,#0c1e2c88 45%,transparent 68%),
+             url('/static/art/orto-plutonia-orbit.webp') no-repeat right 44% / auto 125%;
+}
+.sector-lead {position:relative;isolation:isolate;padding:clamp(24px,3.2vw,48px)}
+.sector-lead .sector-series {display:flex;align-items:center;gap:.65rem;margin:0 0 12px;color:#b6d9ea;font-size:.95rem;font-weight:650}
+.sector-series::before {content:"";width:24px;height:2px;background:#8bc5de}
+.sector-lead h1 {max-width:15ch;font-size:clamp(2.4rem,5vw,4.8rem);letter-spacing:-.055em;line-height:1.02}
+.sector-lead .sector-context {display:flex;align-items:center;gap:10px;margin:14px 0;padding:0;border:0;color:#c6dbe7;font-size:.93rem}
+.sector-context span+span::before {content:"·";padding-inline-end:10px}
+.sector-lead .sector-goal {max-width:52ch;margin:0;font-size:1.02rem;line-height:1.55;color:#d4e0e9}
+.sector-lead .start-actions {margin:20px 0 0}
+.sector-lead .start-actions .primary {background:#b7e8fa;border-color:#b7e8fa;color:#0b2937;box-shadow:none}
+.sector-lead .start-actions .primary:hover {background:#d8f4ff}
+.sector-lead .btn-lite {background:#102332db;border-color:#536e80;color:#e2eef4}
+.sector-balance {display:flex;align-items:center;gap:clamp(20px,4vw,60px);padding:13px clamp(24px,3.2vw,48px);border-top:1px solid #334958;background:#101e2beb}
+.sector-balance h2 {margin:0;color:var(--muted);font-size:.875rem;letter-spacing:0;font-weight:550}
+.sector-balance dl,.sector-figure {display:flex;align-items:center;gap:.55rem;margin:0}
+.sector-balance dl {column-gap:clamp(20px,3.5vw,52px);flex-wrap:wrap}
+.sector-figure {color:#d9e7ef;font-size:.9rem}
+.sector-figure::before {content:"";width:9px;height:9px;border-radius:50%;background:#81b6fd}
+.sector-figure[data-side="cis"]::before {background:#ed9a96;border-radius:2px;transform:rotate(45deg)}
+.sector-figure[data-side="neutral"]::before {background:transparent;border:2px solid #bac4cf;box-sizing:border-box}
+.sector-figure dd {margin:0;color:#fff;font-weight:700;font-variant-numeric:tabular-nums}
+.section-head h2 {line-height:1.2}
+.sector-count,.world-fact dt {font-size:.875rem;color:var(--muted)}
+.sector-count {margin-top:4px}
+.world-fact {margin:0}
+.world-fact dd {font-size:1.05rem;font-weight:620;margin:.2rem 0 0}
+.detail .art-label {text-shadow:0 1px 8px #000}
+.detail .art-label .eyebrow {font-size:.75rem;letter-spacing:.045em}
+.detail-body .line-hint {font-size:.875rem;line-height:1.5}
+.dossier-return {display:none}
+.start-action-card .primary {background:#b7e8fa;color:#0b2937;border-color:#b7e8fa}
+.bodycopy,.section-body p {line-height:1.6}
+.journal-report {margin:8px 0;color:var(--muted)}
+.journal-report summary {cursor:pointer;color:var(--accent);width:fit-content}
+.journal-report p {max-width:74ch;white-space:pre-line;overflow-wrap:anywhere}
+#overlay {color:var(--text);background:#13212e;border-color:#486071}
+#overlay::backdrop {background:rgb(3 9 16 / .76)}
+#form-create fieldset {margin:0;padding:0;min-width:0;border:0;display:grid;gap:14px}
+#form-create legend {margin-bottom:16px;padding:0;font-size:1.1rem;font-weight:650;color:#bcdeef}
+#form-create .btn-row {flex-wrap:wrap}
+#form-create [data-operation-review] h4 {margin:0 0 12px;font-size:1.2rem}
+#form-create [data-operation-review] dl {margin:0}
+#form-create [data-operation-review] dl>div {display:grid;grid-template-columns:minmax(105px,1fr) 2fr;gap:8px;padding:8px 0;border-top:1px solid var(--line)}
+#form-create [data-operation-review] dt {color:var(--muted)}
+#form-create [data-operation-review] dd {margin:0;overflow-wrap:anywhere;white-space:pre-line}
+button:focus-visible,a:focus-visible,summary:focus-visible {outline:2px solid #bdeaff;outline-offset:3px}
+@media (max-width:740px) {
+  .header-actions .btn,.header-actions .icon-btn {min-height:40px}
+  .sector-cover {margin-bottom:14px}
+  .sector-lead::before {
+    inset:0 0 auto;height:220px;
+    background:linear-gradient(0deg,#050d16 0%,transparent 42%),linear-gradient(90deg,#050d16 0%,#050d16c9 42%,#050d1640 100%),
+               url('/static/art/orto-plutonia-orbit.webp') no-repeat right -96px top / auto 100%;
+  }
+  .sector-lead {padding:22px 18px}
+  .sector-lead h1 {max-width:9ch}
+  .sector-lead .sector-goal {font-size:1rem}
+  .sector-balance {display:block;padding:12px 18px}
+  .sector-balance h2 {margin-bottom:6px}
+  .sector-balance dl {align-items:baseline;gap:4px 18px}
+  .sector-figure {font-size:.875rem}
+  .dossier-return {display:inline-flex;min-height:44px;justify-self:start}
+  .terminal-intro .lede {font-size:.95rem}
+}
+
+/* Primary navigation and section disclosure share one link set at all widths. */
+.top #nav {
+  position:relative;display:flex;align-items:stretch;gap:6px;min-width:0;overflow:visible;
+}
+.top #nav[hidden],#sections-panel[hidden],#sections-toggle[hidden] {display:none}
+#nav-quick,.nav-disclosure {display:flex;align-items:stretch}
+#nav-quick {gap:4px}
+#nav .nav-item,#sections-toggle {
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;
+  padding-inline:12px;font:inherit;font-size:.9rem;font-weight:600;white-space:nowrap;
+}
+#sections-toggle {position:relative;border:0;background:transparent;color:var(--muted);cursor:pointer}
+#nav .nav-item:hover,#sections-toggle:hover,#sections-toggle[aria-expanded=true] {color:var(--text);background:#1a2a39}
+#sections-toggle.current {color:var(--text)}
+#sections-toggle.current::after {
+  content:"";position:absolute;inset:auto 10px 0;height:3px;background:var(--terminal-faction,#b9d1ee);
+}
+.nav-chevron {width:7px;height:7px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:translateY(-2px) rotate(45deg)}
+#sections-toggle[aria-expanded=true] .nav-chevron {transform:translateY(2px) rotate(225deg)}
+#sections-panel {
+  position:absolute;z-index:4;left:0;top:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:16px 22px;width:min(31rem,calc(100vw - 3rem));max-height:calc(100dvh - 7rem);overflow:auto;
+  padding:18px;border:1px solid #425766;border-radius:0 0 10px 10px;background:#12212e;
+  box-shadow:0 14px 32px #03091166;color:var(--text);
+}
+#sections-panel.single-group {width:min(16rem,100%);min-width:12rem;grid-template-columns:1fr}
+#sections-panel.opens-above {top:auto;bottom:100%;border-radius:10px 10px 0 0}
+.nav-group {min-width:0}
+.nav-group h2 {margin:0 0 5px;padding:0 7px;color:#a7bac7;font-family:inherit;font-size:.76rem;font-weight:650;line-height:1.4;letter-spacing:.045em}
+.nav-group ul {list-style:none;margin:0;padding:0}
+.nav-section-link {
+  display:flex;align-items:center;gap:9px;min-height:40px;padding:7px;border-radius:5px;
+  font-size:.9rem;line-height:1.3;color:#e1ebf1;
+}
+.nav-section-link .i {width:16px;height:16px;flex:none;color:#9bb6c9}
+.nav-section-link:hover,.nav-section-link:focus-visible {background:#21374a;color:#fff}
+.nav-section-link.current {background:#253d50;color:#fff}
+@media (max-width:900px) {
+  #nav .nav-item,#sections-toggle {padding-inline:9px}
+}
+@media (max-width:740px) {
+  .top #nav {grid-column:1/-1;grid-row:2;justify-content:flex-start;gap:3px;border-top:1px solid #293b4a}
+  #nav-quick {gap:2px}
+  #nav .nav-item,#sections-toggle {height:auto;min-height:44px;padding-inline:9px;font-size:.85rem}
+  #nav .nav-item .i {display:none}
+  #sections-panel {width:min(100%,31rem);padding:12px;gap:12px}
+  .nav-section-link {min-height:44px}
+}
+@media (max-width:420px) {
+  #sections-panel {grid-template-columns:1fr}
+  #sections-panel.single-group {width:100%}
+}
